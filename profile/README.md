@@ -6,27 +6,29 @@
 </p>
 
 <p align="center">
-  <strong>我们是独立游戏工作室 Tesserula，一格一格拼出游戏里的世界。</strong><br>
-  An indie game studio crafting worlds one tile at a time.
+  <strong>An indie game studio crafting worlds one tile at a time.</strong><br>
+  独立游戏工作室，一格一格拼出游戏里的世界。
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/tesserula/endless-rails">
-        <img src="https://raw.githubusercontent.com/tesserula/endless-rails/main/docs/title.png" width="100%" alt="晴野慢车，湖畔的蒸汽列车和车厢里的橘猫">
+        <img src="https://raw.githubusercontent.com/tesserula/endless-rails/main/docs/title.png" width="100%" alt="Endless Rails — a steam train by the lake with an orange cat on board">
       </a>
-      <p><strong>晴野慢车 · Endless Rails</strong></p>
-      <p>把家安在火车上。白天在湖边钓鱼，傍晚回车厢煮一锅汤，和橘猫一起等下一站天亮。</p>
-      <a href="https://github.com/tesserula/endless-rails#开始旅行">开始旅行 →</a>
+      <p><strong>Endless Rails</strong> · 晴野慢车</p>
+      <p>Fish by the lake, grow turnips in the last car, and share supper with your cat. Wherever the train stops, you’re home.</p>
+      <p>在车尾种萝卜，和橘猫一起把家带去下一站。</p>
+      <a href="https://github.com/tesserula/endless-rails/archive/refs/heads/main.zip">Download ZIP</a> · <a href="https://github.com/tesserula/endless-rails#开始旅行">游玩说明</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://tesserula.github.io/code-clash/?lang=zh">
-        <img src="https://raw.githubusercontent.com/tesserula/code-clash/main/preview/duel.png" width="100%" alt="代码擂台，Rust 和 MoonBit 在月下交手">
+      <a href="https://tesserula.github.io/code-clash/?lang=en">
+        <img src="https://raw.githubusercontent.com/tesserula/code-clash/main/preview/en/duel.png" width="100%" alt="Code Clash — Rust and MoonBit face off under the moon">
       </a>
-      <p><strong>代码擂台 · Code Clash</strong></p>
-      <p>从 24 门编程语言里选一位斗士，和朋友共用键盘打一局。小心，Go 会用协程召来两个分身。</p>
-      <a href="https://tesserula.github.io/code-clash/?lang=zh">在线试玩 →</a> · <a href="https://github.com/tesserula/code-clash">GitHub</a>
+      <p><strong>Code Clash</strong> · 代码擂台</p>
+      <p>Pick one of 24 programming languages and challenge a friend on the same keyboard. Watch out for Go and its two goroutine doubles.</p>
+      <p>选一门编程语言上擂台。说好单挑，Go 怎么来了仨？</p>
+      <a href="https://tesserula.github.io/code-clash/?lang=en">Play in English</a> · <a href="https://tesserula.github.io/code-clash/?lang=zh">中文试玩</a> · <a href="https://github.com/tesserula/code-clash">GitHub</a>
     </td>
   </tr>
 </table>
